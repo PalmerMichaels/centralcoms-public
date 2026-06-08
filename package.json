@@ -1,0 +1,21 @@
+{
+  "name": "centralcoms-public",
+  "version": "0.1.0",
+  "description": "Clean-room TypeScript demo of AI-assisted property management operations with synthetic data.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "npm run build && node dist/index.js",
+    "demo": "npm start",
+    "test": "npm run build && node --test dist/workflow.test.js",
+    "check": "npm run build && node --test dist/workflow.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
